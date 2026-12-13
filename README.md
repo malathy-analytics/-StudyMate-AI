@@ -77,9 +77,6 @@ StudyMate AI uses Artificial Intelligence to:
 | SQLite | Store learning performance and application statistics |
 | Python-dotenv | Secure environment variable management |
 
-## 🏗️ Project Structure
-
-```text
 StudyMate-AI/
 │
 ├── app.py
@@ -87,17 +84,21 @@ StudyMate-AI/
 ├── pdf_processor.py
 ├── database.py
 ├── requirements.txt
-├── .env
+├── README.md
 ├── .gitignore
-└── studymate.db
-```
+│
+├── test_ai.py
+├── test_database.py
+├── test_evaluation.py
+├── test_pdf.py
+└── test_topics.py
 
 ## ⚙️ Installation and Setup
 
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/malathy-analytics/-StudyMate-AI.git
 ```
 
 ### Step 2: Open the project folder
