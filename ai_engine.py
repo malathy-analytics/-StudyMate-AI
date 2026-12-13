@@ -6,10 +6,18 @@ from google import genai
 # Load API key
 load_dotenv()
 
+import streamlit as st
+
 API_KEY = os.getenv("GEMINI_API_KEY")
 
 if not API_KEY:
-    raise ValueError("Gemini API key not found in .env file")
+    try:
+        API_KEY = st.secrets["GEMINI_API_KEY"]
+    except Exception:
+        API_KEY = None
+
+if not API_KEY:
+    raise ValueError("Gemini API key not found. Please configure it.")
 
 # Connect Gemini
 client = genai.Client(api_key=API_KEY)
